@@ -2,7 +2,7 @@
   "compilerOptions": {
     "target": "ES2020",
     "module": "CommonJS",
-    "rootDir": "./src",
+    "rootDir": ".",
     "moduleResolution": "Node",
     "outDir": "./build",
     "strict": true,
@@ -12,6 +12,6 @@
     "resolveJsonModule": true,
     "noEmitOnError": true
   },
-  "include": ["src/**/*.ts"],
-  "exclude": ["node_modules"]
+  "include": ["src/**/*.ts", "tests/**/*.ts"],
+  "exclude": ["node_modules", "build"]
 }
